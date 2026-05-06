@@ -2,7 +2,11 @@ const mongoose = require("mongoose");
 
 const productSchema = new mongoose.Schema(
     {
-        product_id: String,
+        product_id: {
+            type: String,
+            required: true,
+            index: true
+        },
         product_name: String,
         category: String,
         discounted_price: String,
@@ -18,10 +22,5 @@ const productSchema = new mongoose.Schema(
     { timestamps: true }
 );
 
-// IMPORTANT: prevent duplicates
-productSchema.index(
-    { product_id: 1, product_name: 1 },
-    { unique: true }
-);
 
 module.exports = mongoose.model("Product", productSchema);

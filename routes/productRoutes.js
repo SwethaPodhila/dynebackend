@@ -7,9 +7,10 @@ const upload = multer({
 });
 
 // controller import
-const { uploadProducts } = require("../controllers/productController");
+const { uploadProducts, getProducts } = require("../controllers/productController");
 
 // 🚀 upload endpoint
 router.post("/upload", upload.single("file"), uploadProducts);
+router.get("/products", getProducts)
 
 module.exports = router;
