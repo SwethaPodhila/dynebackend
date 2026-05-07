@@ -7,7 +7,7 @@ It handles product data, customer reviews, file uploads, and analytics processin
 This backend powers a React-based analytics dashboard.
 
 🚀 Core Features
-📦 Product Management (CRUD APIs)
+📦 Product Management 
 ⭐ Ratings & Reviews Handling
 📊 Analytics Data Support for Dashboard
 📤 CSV / Excel File Upload & Bulk Processing
@@ -17,7 +17,7 @@ This backend powers a React-based analytics dashboard.
 Node.js
 Express.js
 MongoDB (Mongoose)
-Cloudinary (Image Storage)
+Cloudinary 
 Multer (File Upload Handling)
 dotenv
 CORS
@@ -75,14 +75,6 @@ DELETE	/products/:id	Delete product
 Supports CSV / Excel file upload
 Bulk product insertion into MongoDB
 Data validation before storing
-☁️ Cloudinary Integration
-
-Used for:
-
-Product image uploads
-Secure cloud storage
-Optimized image delivery via URL
-🔗 Frontend Integration
 
 This backend is connected to the ReviewIQ frontend dashboard for real-time analytics visualization.
 
